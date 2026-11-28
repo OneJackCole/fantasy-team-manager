@@ -34,6 +34,6 @@
   ],
   "goalies": [
     {"name": "Pyotr Kochetkov", "nhl_team": "CAR", "position": "G", "eligible_positions": ["G"], "status": "Active"},
-    {"name": "Dylan Garand", "nhl_team": "NYR", "position": "G", "eligible_positions": ["G"], "status": "Active"}
+    {"name": "Dustin Wolf", "nhl_team": "CGY", "position": "G", "eligible_positions": ["G"], "status": "Active"}
   ]
 }
