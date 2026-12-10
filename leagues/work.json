@@ -18,7 +18,7 @@
     {"name": "Seth Jarvis", "nhl_team": "CAR", "position": "W", "eligible_positions": ["W"], "status": "Active"},
     {"name": "Martin Necas", "nhl_team": "COL", "position": "W", "eligible_positions": ["W"], "status": "Active"},
     {"name": "Clayton Keller", "nhl_team": "UTA", "position": "Util", "eligible_positions": ["W"], "status": "Active"},
-    {"name": "Andrei Svechnikov", "nhl_team": "CAR", "position": "Util", "eligible_positions": ["W"], "status": "Active"},
+    {"name": "Andrei Svechnikov", "nhl_team": "CAR", "position": "IR+", "eligible_positions": ["W"], "status": "IR"},
     {"name": "Filip Forsberg", "nhl_team": "NSH", "position": "BN", "eligible_positions": ["W"], "status": "Bench"},
     {"name": "Jake Guentzel", "nhl_team": "TB", "position": "BN", "eligible_positions": ["W"], "status": "Bench"},
     {"name": "Aleksander Barkov", "nhl_team": "FLA", "position": "BN", "eligible_positions": ["C"], "status": "Bench"},
