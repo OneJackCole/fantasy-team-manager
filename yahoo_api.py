@@ -17,7 +17,7 @@ from pathlib import Path
 
 import requests
 
-FANTASY_API = "https://fantasy.yahooapis.com/fantasy/v2"
+FANTASY_API = "https://fantasysports.yahooapis.com/fantasy/v2"
 TOKEN_URL = "https://api.login.yahoo.com/oauth2/get_token"
 OAUTH_FILE = Path(__file__).parent / 'oauth2.json'
 # Must match the app's Redirect URI on the Yahoo Developer page exactly. Nothing listens
