@@ -16,12 +16,26 @@ import fantasy
 import yahoo_api
 
 
+def forget_tokens():
+    """Keep only the app's key and secret in oauth2.json, so the next OAuth2() signs in."""
+    data = json.loads(yahoo_api.OAUTH_FILE.read_text(encoding='utf-8'))
+    keep = {k: data[k] for k in ('consumer_key', 'consumer_secret') if k in data}
+    yahoo_api.OAUTH_FILE.write_text(json.dumps(keep, indent=4), encoding='utf-8')
+
+
 def test_connection():
     print("After you sign in, the browser goes to a localhost page that won't load. That's "
           "expected:\ncopy the value after 'code=' in its address bar and paste it below.\n")
-    sc = OAuth2(None, None, from_file='oauth2.json', callback_uri=yahoo_api.REDIRECT_URI)
-    if not sc.token_is_valid():
-        sc.refresh_access_token()
+    try:
+        sc = OAuth2(None, None, from_file='oauth2.json', callback_uri=yahoo_api.REDIRECT_URI)
+        if not sc.token_is_valid():
+            sc.refresh_access_token()
+    except KeyError:
+        # Yahoo refused the saved refresh token (revoked, or issued before the app's
+        # permissions changed): forget the tokens and sign in again
+        print("The saved Yahoo token no longer works - signing in again.\n")
+        forget_tokens()
+        sc = OAuth2(None, None, from_file='oauth2.json', callback_uri=yahoo_api.REDIRECT_URI)
 
     yahoo_api.enable()
     teams = yahoo_api.my_teams()
