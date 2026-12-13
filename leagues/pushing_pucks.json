@@ -26,7 +26,7 @@
   ],
   "defensemen": [
     {"name": "Roman Josi", "nhl_team": "NSH", "position": "D", "eligible_positions": ["D"], "status": "Active"},
-    {"name": "Nikita Zadorov", "nhl_team": "BOS", "position": "BN", "eligible_positions": ["D"], "status": "Bench"},
+    {"name": "Nikita Zadorov", "nhl_team": "BOS", "position": "IR", "eligible_positions": ["D"], "status": "IR"},
     {"name": "Sean Walker", "nhl_team": "CAR", "position": "D", "eligible_positions": ["D"], "status": "Active"},
     {"name": "Cale Makar", "nhl_team": "COL", "position": "D", "eligible_positions": ["D"], "status": "Active"},
     {"name": "Sam Rinzel", "nhl_team": "CHI", "position": "D", "eligible_positions": ["D"], "status": "Active"},
