@@ -22,14 +22,14 @@
     {"name": "Zach Benson", "nhl_team": "BUF", "position": "BN", "eligible_positions": ["LW"], "status": "Bench"},
     {"name": "Brad Marchand", "nhl_team": "FLA", "position": "BN", "eligible_positions": ["LW", "RW"], "status": "Bench"},
     {"name": "Blake Coleman", "nhl_team": "MIN", "position": "BN", "eligible_positions": ["C", "LW"], "status": "Bench"},
-    {"name": "Brock Nelson", "nhl_team": "COL", "position": "IR+", "eligible_positions": ["C"], "status": "IR"}
+    {"name": "Brock Nelson", "nhl_team": "COL", "position": "IR+", "eligible_positions": ["C"], "status": "IR"},
+    {"name": "Tyson Foerster", "nhl_team": "PHI", "position": "BN", "eligible_positions": ["LW", "RW"], "status": "Bench"}
   ],
   "defensemen": [
     {"name": "Roman Josi", "nhl_team": "NSH", "position": "D", "eligible_positions": ["D"], "status": "Active"},
     {"name": "Nikita Zadorov", "nhl_team": "BOS", "position": "IR", "eligible_positions": ["D"], "status": "IR"},
     {"name": "Sean Walker", "nhl_team": "CAR", "position": "D", "eligible_positions": ["D"], "status": "Active"},
     {"name": "Cale Makar", "nhl_team": "COL", "position": "D", "eligible_positions": ["D"], "status": "Active"},
-    {"name": "Sam Rinzel", "nhl_team": "CHI", "position": "D", "eligible_positions": ["D"], "status": "Active"},
     {"name": "Simon Edvinsson", "nhl_team": "DET", "position": "BN", "eligible_positions": ["D"], "status": "Bench"},
     {"name": "Matt Roy", "nhl_team": "WSH", "position": "BN", "eligible_positions": ["D"], "status": "Bench"}
   ],
