@@ -25,13 +25,13 @@
     {"name": "John Tavares", "nhl_team": "TOR", "position": "BN", "eligible_positions": ["C"], "status": "Bench"},
     {"name": "Elias Lindholm", "nhl_team": "BOS", "position": "IR", "eligible_positions": ["C"], "status": "IR"},
     {"name": "Patrick Kane", "nhl_team": "CHI", "position": "IR", "eligible_positions": ["W"], "status": "IR"},
-    {"name": "Brad Marchand", "nhl_team": "FLA", "position": "BN", "eligible_positions": ["W"], "status": "Bench"}
+    {"name": "Alexis Lafrenière", "nhl_team": "NYR", "position": "BN", "eligible_positions": ["W"], "status": "Bench"},
+    {"name": "Matvei Michkov", "nhl_team": "PHI", "position": "BN", "eligible_positions": ["W"], "status": "Bench"}
   ],
   "defensemen": [
     {"name": "Miro Heiskanen", "nhl_team": "DAL", "position": "D", "eligible_positions": ["D"], "status": "Active"},
     {"name": "Shayne Gostisbehere", "nhl_team": "CAR", "position": "D", "eligible_positions": ["D"], "status": "Active"},
     {"name": "Mikhail Sergachev", "nhl_team": "UTA", "position": "IR+", "eligible_positions": ["D"], "status": "IR"},
-    {"name": "Logan Mailloux", "nhl_team": "STL", "position": "BN", "eligible_positions": ["D"], "status": "Bench"},
     {"name": "Vince Dunn", "nhl_team": "SEA", "position": "BN", "eligible_positions": ["D"], "status": "Bench"}
   ],
   "goalies": [
