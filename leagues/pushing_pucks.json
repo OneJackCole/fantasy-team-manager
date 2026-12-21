@@ -20,9 +20,8 @@
     {"name": "Michael Brandsegg-Nygård", "nhl_team": "DET", "position": "RW", "eligible_positions": ["RW"], "status": "Active"},
     {"name": "Steven Stamkos", "nhl_team": "NSH", "position": "BN", "eligible_positions": ["C", "LW", "RW"], "status": "Bench"},
     {"name": "Zach Benson", "nhl_team": "BUF", "position": "BN", "eligible_positions": ["LW"], "status": "Bench"},
-    {"name": "Brad Marchand", "nhl_team": "FLA", "position": "BN", "eligible_positions": ["LW", "RW"], "status": "Bench"},
     {"name": "Blake Coleman", "nhl_team": "MIN", "position": "BN", "eligible_positions": ["C", "LW"], "status": "Bench"},
-    {"name": "Brock Nelson", "nhl_team": "COL", "position": "IR+", "eligible_positions": ["C"], "status": "IR"},
+    {"name": "Brock Nelson", "nhl_team": "COL", "position": "BN", "eligible_positions": ["C"], "status": "Bench"},
     {"name": "Tyson Foerster", "nhl_team": "PHI", "position": "BN", "eligible_positions": ["LW", "RW"], "status": "Bench"}
   ],
   "defensemen": [
