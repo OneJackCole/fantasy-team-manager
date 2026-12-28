@@ -30,7 +30,8 @@
     {"name": "Sean Walker", "nhl_team": "CAR", "position": "D", "eligible_positions": ["D"], "status": "Active"},
     {"name": "Cale Makar", "nhl_team": "COL", "position": "D", "eligible_positions": ["D"], "status": "Active"},
     {"name": "Simon Edvinsson", "nhl_team": "DET", "position": "BN", "eligible_positions": ["D"], "status": "Bench"},
-    {"name": "Matt Roy", "nhl_team": "WSH", "position": "BN", "eligible_positions": ["D"], "status": "Bench"}
+    {"name": "Matt Roy", "nhl_team": "WSH", "position": "IR+", "eligible_positions": ["D"], "status": "DTD"},
+    {"name": "Rasmus Sandin", "nhl_team": "WSH", "position": "BN", "eligible_positions": ["D"], "status": "Bench"}
   ],
   "goalies": [
     {"name": "Joel Hofer", "nhl_team": "STL", "position": "G", "eligible_positions": ["G"], "status": "Active"},
