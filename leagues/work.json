@@ -20,12 +20,13 @@
     {"name": "Clayton Keller", "nhl_team": "UTA", "position": "Util", "eligible_positions": ["W"], "status": "Active"},
     {"name": "Andrei Svechnikov", "nhl_team": "CAR", "position": "BN", "eligible_positions": ["W"], "status": "Bench"},
     {"name": "Filip Forsberg", "nhl_team": "NSH", "position": "BN", "eligible_positions": ["W"], "status": "Bench"},
-    {"name": "Jake Guentzel", "nhl_team": "TB", "position": "BN", "eligible_positions": ["W"], "status": "Bench"},
+    {"name": "Jake Guentzel", "nhl_team": "TB", "position": "IR+", "eligible_positions": ["W"], "status": "DTD"},
     {"name": "Aleksander Barkov", "nhl_team": "FLA", "position": "BN", "eligible_positions": ["C"], "status": "Bench"},
     {"name": "John Tavares", "nhl_team": "TOR", "position": "BN", "eligible_positions": ["C"], "status": "Bench"},
     {"name": "Elias Lindholm", "nhl_team": "BOS", "position": "IR", "eligible_positions": ["C"], "status": "IR"},
-    {"name": "Patrick Kane", "nhl_team": "CHI", "position": "IR", "eligible_positions": ["W"], "status": "IR"},
-    {"name": "Alexis Lafrenière", "nhl_team": "NYR", "position": "BN", "eligible_positions": ["W"], "status": "Bench"}
+    {"name": "Patrick Kane", "nhl_team": "CHI", "position": "IR+", "eligible_positions": ["W"], "status": "DTD"},
+    {"name": "Alexis Lafrenière", "nhl_team": "NYR", "position": "BN", "eligible_positions": ["W"], "status": "Bench"},
+    {"name": "Matty Beniers", "nhl_team": "SEA", "position": "BN", "eligible_positions": ["C"], "status": "Bench"}
   ],
   "defensemen": [
     {"name": "Miro Heiskanen", "nhl_team": "DAL", "position": "D", "eligible_positions": ["D"], "status": "Active"},
